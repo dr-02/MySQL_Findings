@@ -55,7 +55,7 @@ Queries are saved in `solutions/` (`q01.sql` to `q10.sql`).
 
 | # | Key finding | Recommendation |
 |---|---|---|
-| 1 | *To be added* | *To be added* |
+| 1 | *Bengaluru has the lowest gross sales (₹7.99 lakh), about 19% below Kolkata (₹9.85 lakh). Mumbai has the fewest delivered orders (1,190).* | *Focus on Bengaluru and Mumbai: test repeat-order offers and local marketing, then track monthly orders and sales.* |
 | 2 | *To be added* | *To be added* |
 | 3 | *To be added* | *To be added* |
 | 4 | *To be added* | *To be added* |
