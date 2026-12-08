@@ -60,7 +60,7 @@ Queries are saved in `solutions/` (`q01.sql` to `q10.sql`).
 | 3 | *Staples give 48.4% of gross sales (₹21.3 lakh). Household (15.3%) and Personal Care (14.4%) follow. Fruits & Vegetables give only 2.6%.* | *Protect Staples stock and pricing. Add combo offers to grow low-share categories like Fruits & Vegetables.* |
 | 4 | *UPI is 54.99% of orders. COD is 18.85%, Card 18.27% and Wallet 7.88%.* | *Keep UPI reliable and offer UPI cashback. Nudge COD users to prepaid to cut cash handling and cancellations.* |
 | 5 | *Whitefield has the highest cancellation rate (13.02%), then Dwarka (10.91%) and Madhapur (10.31%). Andheri has the lowest (4.55%).* | *Audit these top 3 stores for stock-outs and slow delivery. Copy Andheri's practices.* |
-| 6 | *To be added* | *To be added* |
+| 6 | *Only two stores are slow: Whitefield (24.6 min) and Dwarka (21.6 min). The other 8 average about 16 minutes.* | *Add delivery partners or check dark-store layout at these 2 stores. Both also appear in the top 3 for cancellations in Q5, so slow delivery is a likely cause.* |
 | 7 | *To be added* | *To be added* |
 | 8 | *To be added* | *To be added* |
 | 9 | *To be added* | *To be added* |
