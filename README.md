@@ -61,10 +61,10 @@ Queries are saved in `solutions/` (`q01.sql` to `q10.sql`).
 | 4 | *UPI is 54.99% of orders. COD is 18.85%, Card 18.27% and Wallet 7.88%.* | *Keep UPI reliable and offer UPI cashback. Nudge COD users to prepaid to cut cash handling and cancellations.* |
 | 5 | *Whitefield has the highest cancellation rate (13.02%), then Dwarka (10.91%) and Madhapur (10.31%). Andheri has the lowest (4.55%).* | *Audit these top 3 stores for stock-outs and slow delivery. Copy Andheri's practices.* |
 | 6 | *Only two stores are slow: Whitefield (24.6 min) and Dwarka (21.6 min). The other 8 average about 16 minutes.* | *Add delivery partners or check dark-store layout at these 2 stores. Both also appear in the top 3 for cancellations in Q5, so slow delivery is a likely cause.* |
-| 7 | *To be added* | *To be added* |
-| 8 | *To be added* | *To be added* |
-| 9 | *To be added* | *To be added* |
-| 10 | *To be added* | *To be added* |
+| 7 | *The evening peak is 18:00–21:59, with 19:00 busiest (906 orders). A smaller morning rush is at 8:00–9:59.* | *Schedule more delivery partners from 18:00 to 22:00, plus a smaller morning shift. Keep staffing lean in the afternoon.* |
+| 8 | *Referral customers order most (6.10 per customer), then Organic (5.66) and Google Ads (5.02). Instagram Ads brings 407 customers but only 3.01 orders each.* | *Increase referral rewards. Review Instagram Ads targeting and spend, since it brings many customers who order less.* |
+| 9 | *---* | *---* |
+| 10 | *---* | *---* |
 
 ## Skills demonstrated
 Joins, aggregations, `GROUP BY`, `HAVING`, `CASE`, subqueries, date and time functions, business recommendations.
