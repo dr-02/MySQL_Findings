@@ -63,7 +63,7 @@ Queries are saved in `solutions/` (`q01.sql` to `q10.sql`).
 | 6 | *Only two stores are slow: Whitefield (24.6 min) and Dwarka (21.6 min). The other 8 average about 16 minutes.* | *Add delivery partners or check dark-store layout at these 2 stores. Both also appear in the top 3 for cancellations in Q5, so slow delivery is a likely cause.* |
 | 7 | *The evening peak is 18:00–21:59, with 19:00 busiest (906 orders). A smaller morning rush is at 8:00–9:59.* | *Schedule more delivery partners from 18:00 to 22:00, plus a smaller morning shift. Keep staffing lean in the afternoon.* |
 | 8 | *Referral customers order most (6.10 per customer), then Organic (5.66) and Google Ads (5.02). Instagram Ads brings 407 customers but only 3.01 orders each.* | *Increase referral rewards. Review Instagram Ads targeting and spend, since it brings many customers who order less.* |
-| 9 | *---* | *---* |
+| 9 | *91 of 1,500 customers (about 6%) signed up but never ordered. Hyderabad has the most (25), and Organic has the most by channel (30)* | *Send these 91 a first-order offer, such as free delivery or a small discount, starting with Hyderabad. Track how many convert.* |
 | 10 | *---* | *---* |
 
 ## Skills demonstrated
