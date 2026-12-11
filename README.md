@@ -64,7 +64,7 @@ Queries are saved in `solutions/` (`q01.sql` to `q10.sql`).
 | 7 | *The evening peak is 18:00–21:59, with 19:00 busiest (906 orders). A smaller morning rush is at 8:00–9:59.* | *Schedule more delivery partners from 18:00 to 22:00, plus a smaller morning shift. Keep staffing lean in the afternoon.* |
 | 8 | *Referral customers order most (6.10 per customer), then Organic (5.66) and Google Ads (5.02). Instagram Ads brings 407 customers but only 3.01 orders each.* | *Increase referral rewards. Review Instagram Ads targeting and spend, since it brings many customers who order less.* |
 | 9 | *91 of 1,500 customers (about 6%) signed up but never ordered. Hyderabad has the most (25), and Organic has the most by channel (30)* | *Send these 91 a first-order offer, such as free delivery or a small discount, starting with Hyderabad. Track how many convert.* |
-| 10 | *---* | *---* |
+| 10 | *75 store-product pairs need restocking. New Town (13), Andheri (12) and Salt Lake (10) have the most. Some are nearly empty, such as Energy Drink at Indiranagar (0 in stock).* | *Raise purchase orders now, starting with stock-outs and fast-moving items. Set automatic reorder alerts.* |
 
 ## Skills demonstrated
 Joins, aggregations, `GROUP BY`, `HAVING`, `CASE`, subqueries, date and time functions, business recommendations.
